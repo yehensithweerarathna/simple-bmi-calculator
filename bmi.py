@@ -5,7 +5,6 @@ def calculate_bmi(weight,height):
 with st.container(border=True):
     st.title("👨‍⚕️ BMI Calculator")
     st.caption("Calculate your Body Mass Index quickly and easily.")
-    st.divider()
 
 Weight=st.number_input("Enter Weight (kg) :",
                                             min_value=1.0,
