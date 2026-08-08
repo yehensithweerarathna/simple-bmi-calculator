@@ -2,9 +2,7 @@ import streamlit as st
 def calculate_bmi(weight,height):
     return round(weight/(height**2),2)
 
-with st.container(border=True):
-    st.title("👨‍⚕️ BMI Calculator")
-    st.caption("Calculate your Body Mass Index quickly and easily.")
+st.title("🧑‍⚕️BMI Calculator")
 
 Weight=st.number_input("Enter Weight (kg) :",
                                             min_value=1.0,
