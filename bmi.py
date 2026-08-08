@@ -14,6 +14,7 @@ Height=st.number_input("Enter Height (m)",
                                             max_value=2.5,
                                             step=0.01,
                                             value=1.5)
+st.divider()
 if st.button("Calculate"):
         bmi=calculate_bmi(Weight,Height)
         st.write(f"BMI is : {bmi}")
