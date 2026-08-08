@@ -4,7 +4,7 @@ def calculate_bmi(weight,height):
 
 st.title("🧑‍⚕️BMI Calculator")
 
-st.divider("---")
+st.divider("-")
 
 Weight=st.number_input("Enter Weight (kg) :",
                                             min_value=1.0,
