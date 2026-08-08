@@ -18,7 +18,8 @@ Height=st.number_input("Enter Height (m)",
                                             value=1.5)
 if st.button("Calculate"):
         bmi=calculate_bmi(Weight,Height)
-        st.metric(label="BMI is",value=bmi)
+        
+        st.metric(label="BMI value is",value=bmi)
 
         if bmi<18.5:
                 st.warning("Underweight")
