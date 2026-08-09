@@ -1,6 +1,10 @@
 # Import streamlit library
 import streamlit as st
 
+# Browser tab title
+st.set_page_config(page_title="bmicalculator")
+
+
 # Function to calculate BMI
 def calculate_bmi(weight,height):
     return round(weight/(height**2),2)
