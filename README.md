@@ -2,7 +2,7 @@
 
 My first Python web project built using Streamlit!
 
-🔗 **Try the Live App:** [Click here to launch BMI Calculator](https://bmicalculator-yehen.streamlit.app/)
+**Try the Live App:** [Click here](https://bmicalculator-yehen.streamlit.app/)
 
 ##  Features
 - Calculate BMI based on height and weight
